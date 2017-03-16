@@ -24,4 +24,4 @@
   * [https://www.inflearn.com/](https://www.inflearn.com/)
 
 ## Coursera
-  *[https://www.coursera.org/](https://www.coursera.org/)
+  * [https://www.coursera.org/](https://www.coursera.org/)

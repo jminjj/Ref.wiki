@@ -20,6 +20,8 @@
 ## Opentutorials.org
   * [https://opentutorials.org/](https://opentutorials.org/)
 
-## inflearn/
+## inflearn
   * [https://www.inflearn.com/](https://www.inflearn.com/)
 
+## Coursera
+  *[https://www.coursera.org/](https://www.coursera.org/)
